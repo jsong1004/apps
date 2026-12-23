@@ -354,6 +354,18 @@ export const portfolioData: PortfolioData = {
     ],
     books: [
         {
+            title: "An AI Assistant Who Knows My Work: Muse & Pickle",
+            titleKo: "내 일을 아는 AI 비서, 뮤즈 & 피클",
+            description: "A field guide to working with an AI assistant that actually does the work — email, scheduling, research, documents — not just answers questions. Covers what to delegate, what to approve, and how to build a portable 'second brain' of your own rules and records. All exercises run within the free tier, no coding required. Co-authored with Min-hyuk Kang (Hanbit Media).",
+            status: "Pre-order now · Out Jan 10, 2027",
+            links: [
+                { label: "Official Site", url: "https://minhyeok.me/works/muse-pickle" },
+                { label: "Kyobo", url: "https://product.kyobobook.co.kr/detail/S000222257316" },
+                { label: "Yes24", url: "https://www.yes24.com/product/goods/207034235" },
+                { label: "Aladin", url: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410447304" }
+            ]
+        },
+        {
             title: "This Is How We Came",
             titleKo: "우리는 이렇게 왔다",
             description: "Employment stories of 25 native Koreans who successfully transitioned to US tech companies. Real-world experiences, challenges, and strategies for building a career in American technology.",
@@ -716,6 +728,18 @@ const portfolioDataKo: PortfolioData = {
         }
     ],
     books: [
+        {
+            title: "내 일을 아는 AI 비서, 뮤즈 & 피클",
+            titleKo: "An AI Assistant Who Knows My Work: Muse & Pickle",
+            description: "질문에 답만 하는 AI가 아니라, 메일·일정·조사·문서까지 실제로 일을 처리하는 AI 비서와 함께 일하는 법을 담은 실전 가이드. 무엇을 맡기고 무엇을 승인할지 정하는 기준부터, 비서가 바뀌어도 이어지는 나만의 규칙과 기록인 세컨드 브레인까지 다룹니다. 모든 실습은 코딩 없이 무료 범위에서 진행합니다. 강민혁 공저, 한빛미디어.",
+            status: "예약판매 중 · 2027년 1월 10일 출간 예정",
+            links: [
+                { label: "공식 사이트", url: "https://minhyeok.me/works/muse-pickle" },
+                { label: "교보문고", url: "https://product.kyobobook.co.kr/detail/S000222257316" },
+                { label: "예스24", url: "https://www.yes24.com/product/goods/207034235" },
+                { label: "알라딘", url: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410447304" }
+            ]
+        },
         {
             title: "우리는 이렇게 왔다",
             titleKo: "This Is How We Came",
