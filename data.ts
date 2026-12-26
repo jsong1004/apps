@@ -440,7 +440,7 @@ export const portfolioData: PortfolioData = {
         { name: "AI & ML", skills: ["LangChain", "LangGraph", "CrewAI", "RAG", "GraphRAG", "Google Gemini", "Hugging Face", "TensorFlow.js", "PyTorch", "Vertex AI"] },
         { name: "Web Development", skills: ["React", "Next.js", "Node.js", "Express", "Flask", "Vite", "Tailwind CSS", "Material UI"] },
         { name: "Databases", skills: ["PostgreSQL", "Supabase", "MongoDB", "Firebase", "Neo4j", "MS SQL Server", "MySQL", "Pinecone", "QDrant"] },
-        { name: "Cloud & DevOps", skills: ["GCP", "AWS", "Firebase", "Cloud Run", "Docker", "Ansible", "Chef", "Terraform"] },
+        { name: "Cloud & DevOps", skills: ["GCP", "AWS", "Cloudflare", "Firebase", "Cloud Run", "Docker", "Ansible", "Chef", "Terraform"] },
         { name: "Big Data", skills: ["Apache Druid", "Apache Spark", "Apache Kafka", "Hadoop", "ETL Pipelines"] },
         { name: "Analytics & BI", skills: ["Grafana", "Power BI", "Tableau", "SSRS", "SSIS"] }
     ],
@@ -825,7 +825,7 @@ const portfolioDataKo: PortfolioData = {
         { name: "AI & ML", skills: ["LangChain", "LangGraph", "CrewAI", "RAG", "GraphRAG", "Google Gemini", "Hugging Face", "TensorFlow.js", "PyTorch", "Vertex AI"] },
         { name: "웹 개발", skills: ["React", "Next.js", "Node.js", "Express", "Flask", "Vite", "Tailwind CSS", "Material UI"] },
         { name: "데이터베이스", skills: ["PostgreSQL", "Supabase", "MongoDB", "Firebase", "Neo4j", "MS SQL Server", "MySQL", "Pinecone", "QDrant"] },
-        { name: "클라우드 & DevOps", skills: ["GCP", "AWS", "Firebase", "Cloud Run", "Docker", "Ansible", "Chef", "Terraform"] },
+        { name: "클라우드 & DevOps", skills: ["GCP", "AWS", "Cloudflare", "Firebase", "Cloud Run", "Docker", "Ansible", "Chef", "Terraform"] },
         { name: "빅데이터", skills: ["Apache Druid", "Apache Spark", "Apache Kafka", "Hadoop", "ETL Pipelines"] },
         { name: "분석 & BI", skills: ["Grafana", "Power BI", "Tableau", "SSRS", "SSIS"] }
     ],
