@@ -366,6 +366,18 @@ export const portfolioData: PortfolioData = {
             ]
         },
         {
+            title: "Living with AI",
+            titleKo: "AI와 함께 살아간다는 것",
+            description: "How to accept AI's help without handing yourself over. Following the everyday lives of six characters, this AI ethics book explains how chatbots work and explores hallucination, designed friendliness and emotional dependence, data bias, honesty, and privacy, then helps readers set their own principles for using AI. Co-authored with 박태순 (도서출판 시간의물레).",
+            status: "Published Nov 2, 2026",
+            links: [
+                { label: "Official Site", url: "https://ai-ethics.clearlyreqs.com/" },
+                { label: "Kyobo", url: "https://product.kyobobook.co.kr/detail/S000221810347" },
+                { label: "Yes24", url: "https://www.yes24.com/product/goods/199518645" },
+                { label: "Aladin", url: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=405493678" }
+            ]
+        },
+        {
             title: "This Is How We Came",
             titleKo: "우리는 이렇게 왔다",
             description: "Employment stories of 25 native Koreans who successfully transitioned to US tech companies. Real-world experiences, challenges, and strategies for building a career in American technology.",
@@ -390,13 +402,6 @@ export const portfolioData: PortfolioData = {
             links: [
                 { label: "Official Site", url: "https://life.ai-biz.app/#home" }
             ]
-        },
-        {
-            title: "Living with AI",
-            titleKo: "AI와 함께 살아간다는 것",
-            description: "How to accept AI's help without handing yourself over. Following the everyday lives of six characters, this AI ethics book explains how chatbots work and explores hallucination, designed friendliness and emotional dependence, data bias, honesty, and privacy, then helps readers set their own principles for using AI.",
-            status: "Coming mid-October 2026",
-            links: []
         }
     ],
     lectures: [
@@ -741,6 +746,18 @@ const portfolioDataKo: PortfolioData = {
             ]
         },
         {
+            title: "AI와 함께 살아간다는 것",
+            titleKo: "AI의 도움을 받되 나를 넘겨주지 않는 법",
+            description: "지영·민준·성호, 그리고 하은·영옥·도현의 일상을 따라가며 생성형 AI의 작동 원리부터 환각, 설계된 다정함과 정서적 의존, 데이터 편향, AI 시대의 정직함, 개인정보까지 다룹니다. AI에게 무엇을 맡기고 무엇을 내 손에 남길지, 각자의 AI 사용 원칙을 세우도록 돕는 AI 윤리 교양서입니다. 박태순 공저, 도서출판 시간의물레.",
+            status: "2026년 11월 2일 출간",
+            links: [
+                { label: "공식 사이트", url: "https://ai-ethics.clearlyreqs.com/" },
+                { label: "교보문고", url: "https://product.kyobobook.co.kr/detail/S000221810347" },
+                { label: "예스24", url: "https://www.yes24.com/product/goods/199518645" },
+                { label: "알라딘", url: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=405493678" }
+            ]
+        },
+        {
             title: "우리는 이렇게 왔다",
             titleKo: "This Is How We Came",
             description: "미국 테크 기업으로 성공적으로 전환한 25명의 한국인 취업 이야기. 미국 기술 업계에서 커리어를 쌓기 위한 실제 경험, 도전, 전략을 담았습니다.",
@@ -764,13 +781,6 @@ const portfolioDataKo: PortfolioData = {
             links: [
                 { label: "공식 사이트", url: "https://life.ai-biz.app/#home" }
             ]
-        },
-        {
-            title: "AI와 함께 살아간다는 것",
-            titleKo: "AI의 도움을 받되 나를 넘겨주지 않는 법",
-            description: "지영·민준·성호, 그리고 하은·영옥·도현의 일상을 따라가며 생성형 AI의 작동 원리부터 환각, 설계된 다정함과 정서적 의존, 데이터 편향, AI 시대의 정직함, 개인정보까지 다룹니다. AI에게 무엇을 맡기고 무엇을 내 손에 남길지, 각자의 AI 사용 원칙을 세우도록 돕는 AI 윤리 교양서입니다.",
-            status: "2026년 10월 중순 출간 예정",
-            links: []
         }
     ],
     lectures: [
