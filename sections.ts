@@ -242,7 +242,9 @@ export function renderBooks(container: HTMLElement): void {
             .join('');
 
         card.innerHTML = `
-            <div class="book-icon">\uD83D\uDCD6</div>
+            <div class="book-artwork${book.isSeriesArtwork ? ' book-artwork-series' : ''}">
+                <img src="${book.cover}" alt="${book.title}${book.isSeriesArtwork ? (getLang() === 'ko' ? ' 연재 대표 이미지' : ' series illustration') : (getLang() === 'ko' ? ' 책 표지' : ' book cover')}" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="book-cover">
+            </div>
             ${titleHtml}
             <p class="book-desc">${book.description}</p>
             <div class="book-links">${statusHtml}${linksHtml}</div>

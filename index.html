@@ -19,6 +19,7 @@
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
     <link rel="canonical" href="https://jsong.ai-biz.app/">
     <meta name="theme-color" content="#2563eb">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-profile.png">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
@@ -907,9 +908,27 @@
             padding: 32px;
         }
 
-        .book-icon {
-            font-size: 2.5rem;
-            margin-bottom: 16px;
+        .book-artwork {
+            display: flex;
+            align-items: center;
+            height: 180px;
+            margin-bottom: 20px;
+        }
+
+        .book-cover {
+            display: block;
+            height: 100%;
+            width: auto;
+            max-width: 100%;
+            object-fit: contain;
+            object-position: left center;
+            border-radius: 3px;
+        }
+
+        .book-artwork-series .book-cover {
+            height: auto;
+            max-height: 100%;
+            max-width: min(100%, 320px);
         }
 
         .book-title {

@@ -18,6 +18,8 @@ export interface CareerEntry {
 
 export interface BookEntry {
     title: string;
+    cover: string;
+    isSeriesArtwork?: boolean;
     titleKo?: string;
     description: string;
     status?: string;
@@ -355,6 +357,7 @@ export const portfolioData: PortfolioData = {
     books: [
         {
             title: "An AI Assistant Who Knows My Work: Muse & Pickle",
+            cover: "https://minhyeok.me/_attachments/works/muse-pickle/muse-pickle-cover.jpg",
             titleKo: "내 일을 아는 AI 비서, 뮤즈 & 피클",
             description: "A field guide to working with an AI assistant that actually does the work — email, scheduling, research, documents — not just answers questions. Covers what to delegate, what to approve, and how to build a portable 'second brain' of your own rules and records. All exercises run within the free tier, no coding required. Co-authored with Min-hyuk Kang (Hanbit Media).",
             status: "Pre-order now · Out Jan 10, 2027",
@@ -367,6 +370,7 @@ export const portfolioData: PortfolioData = {
         },
         {
             title: "Living with AI",
+            cover: "https://ai-ethics.clearlyreqs.com/cover.jpg",
             titleKo: "AI와 함께 살아간다는 것",
             description: "How to accept AI's help without handing yourself over. Following the everyday lives of six characters, this AI ethics book explains how chatbots work and explores hallucination, designed friendliness and emotional dependence, data bias, honesty, and privacy, then helps readers set their own principles for using AI. Co-authored with 박태순 (도서출판 시간의물레).",
             status: "Published Nov 2, 2026",
@@ -379,6 +383,7 @@ export const portfolioData: PortfolioData = {
         },
         {
             title: "This Is How We Came",
+            cover: "https://image.yes24.com/goods/63010781/XL",
             titleKo: "우리는 이렇게 왔다",
             description: "Employment stories of 25 native Koreans who successfully transitioned to US tech companies. Real-world experiences, challenges, and strategies for building a career in American technology.",
             links: [
@@ -387,6 +392,7 @@ export const portfolioData: PortfolioData = {
         },
         {
             title: "AI Development Guide",
+            cover: "https://ai-dev.clearlyreqs.com/front-cover.png",
             description: "For everyone who wants to build AI solutions without coding. Covers vibe coding, prompt engineering, AI agents, and production deployment. Mental models before tools, practical intuition over theory.",
             links: [
                 { label: "Official Site", url: "https://ai-dev.clearlyreqs.com/" },
@@ -398,6 +404,8 @@ export const portfolioData: PortfolioData = {
         },
         {
             title: "The Mouth Opens, The Mouth Closes",
+            cover: "https://life.ai-biz.app/assets/illustrations/series-introduction-watercolor.webp",
+            isSeriesArtwork: true,
             description: "A literary nonfiction series on care, consciousness, aging, disability, AI, and the human search for meaning amidst identity breakdown.",
             links: [
                 { label: "Official Site", url: "https://life.ai-biz.app/#home" }
@@ -735,6 +743,7 @@ const portfolioDataKo: PortfolioData = {
     books: [
         {
             title: "내 일을 아는 AI 비서, 뮤즈 & 피클",
+            cover: "https://minhyeok.me/_attachments/works/muse-pickle/muse-pickle-cover.jpg",
             titleKo: "An AI Assistant Who Knows My Work: Muse & Pickle",
             description: "질문에 답만 하는 AI가 아니라, 메일·일정·조사·문서까지 실제로 일을 처리하는 AI 비서와 함께 일하는 법을 담은 실전 가이드. 무엇을 맡기고 무엇을 승인할지 정하는 기준부터, 비서가 바뀌어도 이어지는 나만의 규칙과 기록인 세컨드 브레인까지 다룹니다. 모든 실습은 코딩 없이 무료 범위에서 진행합니다. 강민혁 공저, 한빛미디어.",
             status: "예약판매 중 · 2027년 1월 10일 출간 예정",
@@ -747,6 +756,7 @@ const portfolioDataKo: PortfolioData = {
         },
         {
             title: "AI와 함께 살아간다는 것",
+            cover: "https://ai-ethics.clearlyreqs.com/cover.jpg",
             titleKo: "AI의 도움을 받되 나를 넘겨주지 않는 법",
             description: "지영·민준·성호, 그리고 하은·영옥·도현의 일상을 따라가며 생성형 AI의 작동 원리부터 환각, 설계된 다정함과 정서적 의존, 데이터 편향, AI 시대의 정직함, 개인정보까지 다룹니다. AI에게 무엇을 맡기고 무엇을 내 손에 남길지, 각자의 AI 사용 원칙을 세우도록 돕는 AI 윤리 교양서입니다. 박태순 공저, 도서출판 시간의물레.",
             status: "2026년 11월 2일 출간",
@@ -759,6 +769,7 @@ const portfolioDataKo: PortfolioData = {
         },
         {
             title: "우리는 이렇게 왔다",
+            cover: "https://image.yes24.com/goods/63010781/XL",
             titleKo: "This Is How We Came",
             description: "미국 테크 기업으로 성공적으로 전환한 25명의 한국인 취업 이야기. 미국 기술 업계에서 커리어를 쌓기 위한 실제 경험, 도전, 전략을 담았습니다.",
             links: [
@@ -767,6 +778,7 @@ const portfolioDataKo: PortfolioData = {
         },
         {
             title: "AI 개발 가이드",
+            cover: "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/38/29/29/382929f9-86c1-d070-6c71-80eff7324d36/0004146864.jpg/626x0w.webp",
             description: "코딩 없이 AI 솔루션을 구축하고 싶은 모든 이를 위한 가이드. 바이브 코딩, 프롬프트 엔지니어링, AI 에이전트, 프로덕션 배포를 다룹니다. 도구보다 먼저 멘탈 모델, 이론보다 실용적 직관.",
             links: [
                 { label: "공식 사이트", url: "https://ai-dev-ko.clearlyreqs.com/" },
@@ -777,6 +789,8 @@ const portfolioDataKo: PortfolioData = {
         },
         {
             title: "The Mouth Opens, The Mouth Closes",
+            cover: "https://life.ai-biz.app/assets/illustrations/series-introduction-watercolor.webp",
+            isSeriesArtwork: true,
             description: "돌봄, 의식, 노화, 장애, AI, 그리고 정체성 붕괴 속에서 의미를 찾는 인간의 탐구에 관한 문학적 논픽션 시리즈입니다.",
             links: [
                 { label: "공식 사이트", url: "https://life.ai-biz.app/#home" }
